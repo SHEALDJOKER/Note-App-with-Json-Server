@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "name": "samir",
+      "phone": "9747282471",
+      "age": "19",
+      "email": "samir@gmail.com",
+      "password": "12345678",
+      "id": 1
+    },
+    {
+      "name": "uvais",
+      "phone": "9037031514",
+      "age": "18",
+      "email": "uvais@gmail.com",
+      "password": "12345678",
+      "id": 2
+    },
+    {
+      "name": "abhinand",
+      "phone": "8921826827",
+      "age": "17",
+      "email": "abhinand@gmail.com",
+      "password": "12345678",
+      "id": 3
+    },
+    {
+      "name": "salim",
+      "phone": "9447743571",
+      "age": "19",
+      "email": "salim@gmail.com",
+      "password": "12345678",
+      "id": 4
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "samir ",
+      "content": "samir is brillient studentt",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 2,
+      "title": "dsfs",
+      "content": "wdsvsDwvs",
+      "date": "2026-11-30"
+    }
+  ]
+}
